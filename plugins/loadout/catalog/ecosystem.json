@@ -77,7 +77,7 @@
     "signals": [],
     "official": true,
     "category": "development",
-    "homepage": "https://github.com/SalesforceAIResearch/agentforce-adlc",
+    "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc",
     "install": {
       "type": "plugin",
       "marketplace": "claude-plugins-official",
@@ -1771,29 +1771,6 @@
       "plugin": "confidence",
       "commands": [
         "/plugin install confidence@claude-plugins-official"
-      ]
-    }
-  },
-  {
-    "id": "convex",
-    "tier": "official",
-    "type": "skill",
-    "name": "Convex",
-    "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
-    "domains": [
-      "backend-api",
-      "data-ml"
-    ],
-    "signals": [],
-    "official": true,
-    "category": "database",
-    "homepage": "https://github.com/get-convex/convex-backend-skill",
-    "install": {
-      "type": "plugin",
-      "marketplace": "claude-plugins-official",
-      "plugin": "convex",
-      "commands": [
-        "/plugin install convex@claude-plugins-official"
       ]
     }
   },
